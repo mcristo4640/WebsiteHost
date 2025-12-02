@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matthew Cristoforo | Portfolio</title>
+
+    <!-- (css link for formatting, spacing, layout, rwd, colors) -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="images/umassboston.png" alt="UMass Boston" class="nav-logo">
+        Matthew Cristoforo
+    </div>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#college">College Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- (index page / home section) -->
+<section id="home" class="hero">
+    <h1>Matthew Cristoforo</h1>
+    <p>Information Technology • Business Intelligence • UMass Boston</p>
+</section>
+
+<!-- (about section) -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I’m Matthew, an Information Technology major here at UMass Boston with a focus on Business Intelligence. I am 20 years old 	and am going to be a senior and likely graduate in the year 2027. I enjoy fitness and technology as I have been involving 	my self with computers since I was a kid. My dream was to always make a video game of some sort or manage a game/business 	and I have been working toward that ever since.</p>
+</section>
+
+<!-- (college journey - table requirement) -->
+<section id="college" class="section alt">
+    <h2>My College Journey</h2>
+    <p>A brief outline of my academic years at UMass Boston.</p>
+
+    <table class="styled-table">
+        <tr><th>Year</th><th>Highlights</th></tr>
+        <tr><td>Freshman</td><td>Intro to CS, foundational IT classes</td></tr>
+        <tr><td>Sophomore</td><td>Statistics, programming basics, BI track started</td></tr>
+        <tr><td>Junior</td><td>Advanced IT, projects, hands-on assignments</td></tr>
+	<tr><td>Senior</td><td>TBA</td></tr>
+    </table>
+</section>
+
+<!-- (projects) -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Personal Website</h3>
+            <p>This very website was completed in IT 240 - Web Fluency, and is the foundational piece to my future achievements. 	    </p>
+        </div>
+        <div class="card">
+            <h3>Research Project</h3>
+            <p>I completed my first major research assignment on Student Loans in BC 290 - Professional Written Communication & 	    Critical Analysis, and this is the project that taught me how to go about researching new topics. </p>
+        </div>
+        <div class="card">
+            <h3>Database for School Directory</h3>
+            <p>During my MSIS 230L OL - Relational Databases course, I made a database that organized all students and faculty 	     
+            into their respective courses. This allowed students to register for course, professors to teach classes etc.</p>
+        </div>
+    </div>
+</section>
+
+<!-- (skills - list requirement) -->
+<section id="skills" class="section alt">
+    <h2>Skills</h2>
+
+    <ul class="skills-list">
+        <li>
+            HTML & CSS
+            <img src="images/html.png" alt="HTML Icon" class="skill-icon">
+        </li>
+
+        <li>
+            JavaScript
+            <img src="images/JavaScript.png" alt="JavaScript Icon" class="skill-icon">
+        </li>
+
+        <li>
+            Python Basics
+            <img src="images/python.png" alt="Python Icon" class="skill-icon">
+        </li>
+
+        <li>
+            Business Intelligence Concepts
+            <img src="images/Business.png" alt="Business Intelligence Icon" class="skill-icon">
+        </li>
+
+        <li>
+            Data Analysis
+            <img src="images/data.png" alt="Data Analysis Icon" class="skill-icon">
+        </li>
+    </ul>
+</section>
+
+<!-- (Tried to include a video but i kept getting errors from youtube) -->
+<section id="experiences" class="section">
+    <h2>Experiences</h2>
+    <div class="exp-container">
+        <ul class="exp-list">
+            <li>[2019 - Present] Grocery Store Employee</li>
+            <li>[2025 - Present] Small IT Assistant at Work</li>
+            <li>[2023 - 2027] UMass Boston Student - Information Technology</li>
+            <li>[2020 - 2024] Game Designer for a Small Team</li>
+        </ul>
+        <div class="exp-video">
+            <iframe width="100%" height="315" 
+                src="https://www.youtube.com/embed/sR2vpgLMjmw" 
+                title="UMass Boston Campus" frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- (contact me) -->
+<section id="contact" class="section alt">
+    <h2>Contact Me</h2>
+
+    <!-- (form requirement) -->
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send</button>
+    </form>
+
+    <!-- (Instagram social media link Extra Credit) -->
+    <div class="social-area">
+        <p>Follow Me on Instagram:</p>
+        <a href="https://instagram.com/matt.cristoforo" target="_blank" class="insta-link">
+            <img src="images/Instagram_icon.png" alt="Instagram" class="icon">
+            @matt.cristoforo
+        </a>
+    </div>
+</section>
+
+<!-- (footer + javascript last-modified) -->
+<footer>
+    <p>Last Modified: <span id="lastModified"></span></p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
